@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:10:02Z",
+  "last_updated": "2026-12-02T09:48:07Z",
   "source": "Tradedar Events Calendar 2026 — 100 Top Events",
   "conferences": [
     {
@@ -636,13 +636,13 @@
       "luma_slug": "koreablockchainweek",
       "events": [
         {
-          "api_id": "evt-Q9UcA3RhIEKRx03",
-          "name": "Yellow Korea Meetup #3 — XRP & AI Coffee Chat",
-          "start_at": "2026-10-28T10:00:00.000Z",
-          "end_at": "2026-10-28T13:00:00.000Z",
-          "url": "https://lu.ma/yellowkr3",
-          "cover_url": "https://images.lumacdn.com/uploads/u0/cdb20c22-2202-488b-8838-015e9338f2fd.png",
-          "location": "Cafe en Travel, 45 Gangnam-daero 102-gil, Gangnam District, Seoul, South Korea"
+          "api_id": "evt-7d66e1f31P1x32T",
+          "name": "[Sanctum x Superteam Korea] 생텀 딥다이브 & 앱 소개: CEO AMA",
+          "start_at": "2026-12-02T10:00:00.000Z",
+          "end_at": "2026-12-02T11:00:00.000Z",
+          "url": "https://lu.ma/1p9onaut",
+          "cover_url": "https://images.lumacdn.com/uploads/ys/4841250e-8e18-45ef-abd1-b69cf632a85d.png",
+          "location": ""
         }
       ]
     },
