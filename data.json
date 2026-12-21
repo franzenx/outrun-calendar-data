@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T13:51:24Z",
+  "last_updated": "2026-12-21T23:55:28Z",
   "source": "Tradedar Events Calendar 2026 — 100 Top Events",
   "conferences": [
     {
@@ -636,13 +636,13 @@
       "luma_slug": "koreablockchainweek",
       "events": [
         {
-          "api_id": "evt-7d66e1f31P1x32T",
-          "name": "[Sanctum x Superteam Korea] 생텀 딥다이브 & 앱 소개: CEO AMA",
-          "start_at": "2026-12-02T10:00:00.000Z",
-          "end_at": "2026-12-02T11:00:00.000Z",
-          "url": "https://lu.ma/1p9onaut",
-          "cover_url": "https://images.lumacdn.com/uploads/ys/4841250e-8e18-45ef-abd1-b69cf632a85d.png",
-          "location": ""
+          "api_id": "evt-TdHEQCBpYjk7Q0j",
+          "name": "CoinEasy Seoul Live: Upside Arena Edition",
+          "start_at": "2026-12-30T10:00:00.000Z",
+          "end_at": "2026-12-30T12:30:00.000Z",
+          "url": "https://lu.ma/upside-seoul",
+          "cover_url": "https://images.lumacdn.com/uploads/x1/14c1239b-2190-49ed-8083-7f8e0706a4b9.png",
+          "location": "Cafe en Travel, 45 Gangnam-daero 102-gil, Gangnam District, Seoul, South Korea"
         }
       ]
     },
